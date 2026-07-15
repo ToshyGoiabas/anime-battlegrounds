@@ -1,0 +1,49 @@
+{
+	"npc_batai": {
+		"normal1": [
+		{
+			"dname": "batai",
+			"expression": "happy1",
+			"ctext": "Hi, I'm Tanpopo ( ˙ᗜ˙ ).\n You can call me Batai."
+		},
+		{
+			"dname": "player",
+			"expression": "confused",
+			"ctext": "Who are you?"
+		},
+		{
+			"dname": "batai",
+			"expression": "suspicious",
+			"ctext": "I just told you, Batai. Are you\n an idiot?"
+		},
+		{
+			"dname": "batai",
+			"expression": "happy2",
+			"ctext": "Well... I have a quest for you!!!"
+		},
+		{
+			"dname": "batai",
+			"expression": "happy1",
+			"ctext": "Defeat those bandits.\n I'll reward you well\n (ദ്ദി˙ᗜ˙)"
+		},
+		{
+			"dname": "player",
+			"expression": "happy1",
+			"ctext": "Okay..."
+		}
+		],
+		
+		"normal2": [
+		{
+			"dname": "batai",
+			"expression": "suspicious",
+			"ctext": "Oh... is it your\n first time around here?"
+		},
+		{
+			"dname": "batai",
+			"expression": "happy2",
+			"ctext": "Just... try to take those\n guys out and don't think\n too much about it ˙ᵕ˙"
+		},
+		]
+	}
+}

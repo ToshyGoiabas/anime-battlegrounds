@@ -1,0 +1,49 @@
+{
+	"npc_batai": {
+		"normal1": [
+		{
+			"dname": "batai",
+			"expression": "happy1",
+			"ctext": "Olá, eu sou a Tanpopo ( ˙ᗜ˙ ).\n Pode me chamar de Batai"
+		},
+		{
+			"dname": "player",
+			"expression": "confused",
+			"ctext": "Quem é você?"
+		},
+		{
+			"dname": "batai",
+			"expression": "suspicious",
+			"ctext": "Acabei de dizer, Batai. Você é\n idiota?"
+		},
+		{
+			"dname": "batai",
+			"expression": "happy2",
+			"ctext": "Bem... tenho uma missão pra você!!!"
+		},
+		{
+			"dname": "batai",
+			"expression": "happy1",
+			"ctext": "Derrote esses bandidos.\n Lhe recompensarei bem\n (ദ്ദി˙ᗜ˙)"
+		},
+		{
+			"dname": "player",
+			"expression": "happy1",
+			"ctext": "Tá..."
+		}
+		],
+		
+		"normal2": [
+		{
+			"dname": "batai",
+			"expression": "suspicious",
+			"ctext": "A... é a sua primeira vez por aqui?"
+		},
+		{
+			"dname": "batai",
+			"expression": "happy2",
+			"ctext": "Só... tenta acabar com esses\n caras e não pensa muito ˙ᵕ˙"
+		}
+		]
+	}
+}
