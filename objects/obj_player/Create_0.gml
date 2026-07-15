@@ -29,7 +29,7 @@ ds_list_add(global.mobs,id)
 	_direction = direction_list.down
 	
 	//Ataque
-	attack_input = true //variavel para input buffer
+	attack_input = false //variavel para input buffer
 	attacking = false
 	can_attack = true
 	attack_inst = undefined
@@ -91,7 +91,7 @@ movement = function()
 	}
 		
 	//Definindo direção
-	if(state != states.atk && global.game_state != dialogue)
+	if(state != states.atk && !attacking && global.game_state != dialogue)
 	{
 		if(_right_input)
 		{
@@ -227,17 +227,35 @@ movement = function()
 
 ///@method attack
 attack = function()
-{
+{	
+	//Pegando input
 	if(gamepad_connect()) var _key = max(keyboard_check_pressed(ord("X")),keyboard_check_pressed(ord("J")),keyboard_check_pressed(vk_numpad5),gamepad_button_check_pressed(global.gamepad,gp_shoulderrb))
 	
 	else var _key = max(keyboard_check_pressed(ord("X")),keyboard_check_pressed(ord("J")),keyboard_check_pressed(vk_numpad5))
 	
-	if(_key && !attacking && global.game_state != dialogue && attack_input == true)
+	if(attack_inst != undefined)
 	{
-		//Começa a atacar
-		attacking = true
+		//Fazendo input buffer
+		var _image_index = attack_inst.image_index; var _image_number = attack_inst.image_number - 1;
+		
+		if(_image_index >= _image_number - _image_number / 4 && _key) attack_input = true
 	}
 	
+	if(_key && !attacking && global.game_state != dialogue)
+	{
+		//Reseta a varivel de input buffer
+		attack_input = true	
+	}
+	
+	if(attack_input) 
+	{
+		//Reseta o input buffer
+		if(!attacking) attack_input = false
+		
+		//Começa a atacar
+		attacking = true		
+	}
+		
 	if(attacking)
 	{
 		//Parar de movimentar
