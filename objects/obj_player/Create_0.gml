@@ -29,7 +29,7 @@ ds_list_add(global.mobs,id)
 	_direction = direction_list.down
 	
 	//Ataque
-	attack_input = true
+	attack_input = true //variavel para input buffer
 	attacking = false
 	can_attack = true
 	attack_inst = undefined
@@ -91,7 +91,7 @@ movement = function()
 	}
 		
 	//Definindo direção
-	if(state != states.atk and global.game_state != dialogue)
+	if(state != states.atk && global.game_state != dialogue)
 	{
 		if(_right_input)
 		{
@@ -206,7 +206,7 @@ movement = function()
 	stamina = clamp(stamina,0,stamina_max)
 	
 	//Aplica na movimentação
-	if(can_move and global.game_state != dialogue)
+	if(can_move && global.game_state != dialogue)
 	{
 		hspd = (_h * spd) * global.motion
 		vspd = (_v * spd) * global.motion
